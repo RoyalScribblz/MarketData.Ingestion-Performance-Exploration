@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Parser/">
+    <Project Path="MarketData.Ingestion.Parser.Benchmarks/MarketData.Ingestion.Parser.Benchmarks.csproj" />
+    <Project Path="MarketData.Ingestion.Parser/MarketData.Ingestion.Parser.csproj" />
+  </Folder>
+</Solution>
